@@ -1,4 +1,18 @@
-![Snehansu Nag — OT security, applied AI and software engineering](assets/profile.png)
+<a href="https://snehansiuuu.github.io/snehansiuuu/#risk"><img src="assets/profile.png" alt="Snehansu Nag — OT security, applied AI and software engineering. Open the risk calculator."><br><strong>Try the risk calculator ↗</strong></a>
+
+<details>
+<summary><strong>What changes if I switch off Telnet?</strong></summary>
+
+In this simulated assessment, Telnet contributes **20 points**. Removing it leaves port 80 (7.5) and FTP (16).
+
+| | With Telnet | Without Telnet |
+| --- | --- | --- |
+| Overall score | **43.5 / 100 · Medium** | **23.5 / 100 · Low** |
+| Highest service finding | Critical · Telnet | High · FTP |
+
+The overall score drops to Low, but FTP still merits attention. [Change the inputs yourself ↗](https://snehansiuuu.github.io/snehansiuuu/#risk)
+
+</details>
 
 [Explore the interactive portfolio ↗](https://snehansiuuu.github.io/snehansiuuu/) · [LinkedIn ↗](https://www.linkedin.com/in/snehansunag/)
 
