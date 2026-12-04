@@ -1,4 +1,4 @@
-<a href="https://snehansiuuu.github.io/snehansiuuu/#risk"><img src="assets/profile.png" alt="Snehansu Nag — OT security, applied AI and software engineering. Open the risk calculator."><br><strong>Try the risk calculator ↗</strong></a>
+<a href="https://snehansiuuu.github.io/snehansiuuu/#risk"><img src="assets/portfolio-banner.svg" alt="Snehansu Nag — OT security, applied AI and software engineering. Open the risk calculator."><br><strong>Try the risk calculator ↗</strong></a>
 
 <details>
 <summary><strong>What changes if I switch off Telnet?</strong></summary>
