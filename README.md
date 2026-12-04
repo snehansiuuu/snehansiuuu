@@ -4,9 +4,11 @@
 
 I build software that helps people investigate changes and decide what needs attention. In **CARA-OT**, that means tracing a configuration change to the pump it affects. At **Reflow**, it meant connecting operational questions to internal procedures and PostgreSQL records.
 
-**[Cybersecurity & OT/ICS](https://snehansiuuu.github.io/snehansiuuu/#skill-security)** · Vulnerability assessment · NetworkX · CVE  
-**[Applied AI & automation](https://snehansiuuu.github.io/snehansiuuu/#skill-ai)** · Python · LangChain · Ollama · Copilot Studio  
-**[Full-stack engineering](https://snehansiuuu.github.io/snehansiuuu/#skill-software)** · React · TypeScript · Express · PostgreSQL  
+**[Cybersecurity & OT/ICS](https://snehansiuuu.github.io/snehansiuuu/#skill-security)** · Vulnerability assessment · PLC/HMI analysis · Wireshark · Nmap  
+**[Generative AI & automation](https://snehansiuuu.github.io/snehansiuuu/#skill-ai)** · RAG · LangChain · Ollama · prompt engineering · Copilot Studio  
+**[Machine learning foundations](https://snehansiuuu.github.io/snehansiuuu/#skill-ml)** · PyTorch · TensorFlow/Keras · scikit-learn · NLP · model evaluation  
+**[Data engineering & analysis](https://snehansiuuu.github.io/snehansiuuu/#skill-data)** · Python · SQL · PostgreSQL · preprocessing · pandas · NumPy  
+**[Full-stack engineering](https://snehansiuuu.github.io/snehansiuuu/#skill-software)** · TypeScript · React · Angular · Express · FastAPI · OpenAPI  
 
 ## Selected projects
 
@@ -17,30 +19,56 @@ I build software that helps people investigate changes and decide what needs att
 
 ## Skills in practice
 
-<details open>
-<summary><strong>Cybersecurity & industrial systems</strong></summary>
+<details>
+<summary><strong>Cybersecurity &amp; OT/ICS</strong></summary>
 
-**OT/ICS security · vulnerability assessment · CVE references · configuration analysis · NetworkX**
+**CARA-OT** · Python, NetworkX, PLC/HMI configuration analysis, firewall rule review, dependency mapping, backup integrity checks. I compared PLC, HMI and firewall exports, then traced each change through a dependency graph to the affected equipment. I checked maintenance approvals and backup coverage across 12 labelled scenarios in two simulated OT environments.
 
-I compare PLC, HMI and firewall exports, trace dependencies and check maintenance approvals and backup integrity. My network dashboard uses explainable rules and fixed weights to prioritize simulated findings.
+**Vulnerability Assessment Dashboard** · Security rules, CVE references, risk scoring. I mapped simulated ports and services to rule-based findings and tracked the severity of each finding separately from the overall weighted risk score. A critical issue can trigger an alert even when the overall assessment is medium.
+
+**Additional tools and skills** · TCP/IP, network traffic analysis, Wireshark, Nmap, OWASP ZAP, Kali Linux, Windows.
 
 </details>
 
 <details>
-<summary><strong>Applied AI & automation</strong></summary>
+<summary><strong>Generative AI &amp; automation</strong></summary>
 
-**Python · retrieval-augmented generation (RAG) · LangChain · Ollama · prompt engineering · Microsoft Copilot Studio**
+**Reflow Technologies** · Python, LangChain, Ollama, PostgreSQL, RAG, intent-based routing. I routed operational questions to a database lookup, a troubleshooting workflow or an analysis workflow. The deployed Python services used company records and internal procedures to ground the answers.
 
-At Reflow, I deployed retrieval services that routed questions to database lookup, troubleshooting or analysis. At Siemens, I built a proposal agent that retrieved approved responses and referred uncertain drafts to experts. Manual research and drafting time fell by an estimated 50–60%.
+**Siemens** · Copilot Studio, prompt engineering, structured outputs, human-in-the-loop review. I built an agent that classified IT/OT proposal requirements, retrieved approved answers and flagged uncertain drafts for expert review. Manual research and drafting time fell by an estimated 50–60%.
+
+**CARA-OT** · Local LLM inference, evidence grounding, output validation. I used a local language model to explain change findings. The application checked the identifiers and measured values in each explanation against the underlying evidence.
 
 </details>
 
 <details>
-<summary><strong>Software engineering</strong></summary>
+<summary><strong>Machine learning foundations</strong></summary>
 
-**TypeScript · React · Angular · Node.js · Express · FastAPI · PostgreSQL · Drizzle ORM · Tailwind CSS · OpenAPI · Git**
+**Methods and frameworks** · Deep learning, natural language processing (NLP), computer vision, transformers, transfer learning, feature engineering, model evaluation, PyTorch, TensorFlow/Keras, scikit-learn.
 
-I used a shared OpenAPI contract for request validation and typed React clients in the assessment dashboard. At ProVerne, I worked on an Angular airline benefits portal with PostgreSQL-backed APIs.
+</details>
+
+<details>
+<summary><strong>Data engineering &amp; analysis</strong></summary>
+
+**Praeferre** · Python, document preprocessing, LLM integration. I refined the preprocessing pipeline for a UK GDPR document scanner so the language model received more consistent inputs for regulatory review.
+
+**Reflow Technologies** · SQL, PostgreSQL, Python APIs, cloud deployment. I connected operational records to a custom API and deployed the retrieval services to the company cloud so staff could query those records alongside internal procedures.
+
+**Additional tools and skills** · pandas, NumPy, Jupyter.
+
+</details>
+
+<details>
+<summary><strong>Full-stack engineering</strong></summary>
+
+**Vulnerability Assessment Dashboard** · React, TypeScript, Express, PostgreSQL, Drizzle ORM, OpenAPI, Tailwind CSS, Zod, React Query. I connected a React dashboard to an Express API and persisted assessments, findings and alerts in PostgreSQL. A shared OpenAPI contract generated request validation and typed client hooks.
+
+**ProVerne Solutions** · Angular, REST APIs, PostgreSQL. I improved the airline employee benefits portal and connected its Angular interface to PostgreSQL-backed APIs so users could access benefits data through the portal.
+
+**CARA-OT** · FastAPI, Python, functional testing. I designed 32 functional test cases for the read-only service and evaluated its findings across two simulated OT environments.
+
+**Additional tools and skills** · JavaScript, Java, Bash, HTML, CSS, Flask, Next.js, Git.
 
 </details>
 
